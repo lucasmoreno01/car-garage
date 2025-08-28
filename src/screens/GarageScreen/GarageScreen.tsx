@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text } from 'react-native';
 
 import { styles } from './style';
+import CardView from '../../components/CardView';
 
 
 export function GarageScreen() {
@@ -26,11 +27,10 @@ export function GarageScreen() {
             bottom: 0, left: 0, transform: [{ rotate: "270deg" }]
           }]}></View>
 
-
-
+        <CardView />
 
       </View>
-      <Text>GarageScreen works</Text>
+
     </View>
   );
 }
